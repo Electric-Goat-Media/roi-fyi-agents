@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fyi.roi/calculators",
+  "title": "ROI.fyi",
+  "description": "Free financial calculators: loans, mortgages, compound interest, retirement, tax and business ROI.",
+  "version": "1.0.0",
+  "websiteUrl": "https://roi.fyi/",
+  "icons": [
+    {
+      "src": "https://roi.fyi/images/logo-400.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://roi.fyi/mcp"
+    }
+  ]
+}

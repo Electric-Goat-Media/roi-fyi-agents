@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "roi-fyi": {
+      "type": "http",
+      "url": "https://roi.fyi/mcp"
+    }
+  }
+}

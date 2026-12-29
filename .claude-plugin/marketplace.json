@@ -1,0 +1,16 @@
+{
+  "name": "roi-fyi",
+  "description": "ROI.fyi's free financial calculators for Claude Code.",
+  "owner": {
+    "name": "ROI.fyi (Electric Goat Media, LLC)",
+    "url": "https://roi.fyi/"
+  },
+  "plugins": [
+    {
+      "name": "roi-fyi",
+      "source": "./",
+      "description": "Run ROI.fyi's 114 free financial calculators from your agent: loans, mortgages, compound interest, retirement, tax, real estate, insurance and business ROI. Every answer links to the calculator, prefilled with your inputs.",
+      "category": "finance"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "roi-fyi",
+  "displayName": "ROI.fyi Calculators",
+  "version": "1.0.0",
+  "description": "Run ROI.fyi's 114 free financial calculators from your agent: loans, mortgages, compound interest, retirement, tax, real estate, insurance and business ROI. Every answer links to the calculator, prefilled with your inputs.",
+  "author": {
+    "name": "ROI.fyi (Electric Goat Media, LLC)",
+    "url": "https://roi.fyi/"
+  },
+  "homepage": "https://roi.fyi/",
+  "repository": "https://github.com/Electric-Goat-Media/roi-fyi-agents",
+  "license": "MIT",
+  "keywords": [
+    "finance",
+    "calculator",
+    "mortgage",
+    "loan",
+    "retirement",
+    "compound-interest",
+    "roi",
+    "tax",
+    "real-estate",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://github.com/Electric-Goat-Media/roi-fyi-agents#readme",
+  "supportUrl": "https://roi.fyi/contact/",
+  "privacyPolicyUrl": "https://roi.fyi/privacy-policy/",
+  "termsOfServiceUrl": "https://roi.fyi/terms/"
+}

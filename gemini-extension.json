@@ -1,0 +1,10 @@
+{
+  "name": "roi-fyi",
+  "version": "1.0.0",
+  "description": "Run ROI.fyi's 114 free financial calculators from your agent: loans, mortgages, compound interest, retirement, tax, real estate, insurance and business ROI. Every answer links to the calculator, prefilled with your inputs.",
+  "mcpServers": {
+    "roi-fyi": {
+      "httpUrl": "https://roi.fyi/mcp"
+    }
+  }
+}
