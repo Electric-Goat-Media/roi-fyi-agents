@@ -116,7 +116,9 @@ Or in `.vscode/mcp.json`:
 
 ### Kiro
 
-Add this to `~/.kiro/settings/mcp.json`:
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=roi-fyi&config=%7B%22url%22%3A%22https%3A%2F%2Froi.fyi%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Or add this to `~/.kiro/settings/mcp.json`:
 
 ```json
 { "mcpServers": { "roi-fyi": { "url": "https://roi.fyi/mcp" } } }
@@ -329,7 +331,8 @@ Stock and coin backtests, the Monte Carlo retirement simulator and the 4% rule p
 
 - Results are hypothetical. They are not financial, tax or legal advice.
 - Rates and limits the calculators use (IRS limits, tax brackets, Federal Reserve loan rates, Social Security figures) are updated on the site on a schedule.
-- Questions or a calculator you'd like to see: [roi.fyi/contact](https://roi.fyi/contact/).
+- Support: questions, problems or a calculator you'd like to see go to [roi.fyi/contact](https://roi.fyi/contact/) or hello@roi.fyi.
+- Privacy: the MCP server and API need no account or key. See the [privacy policy](https://roi.fyi/privacy-policy/).
 
 ## License
 
